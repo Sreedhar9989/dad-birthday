@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Happy Birthday Dad 🎂</title>
+
+  <!-- WhatsApp preview -->
+  <meta property="og:title" content="Happy Birthday Dad 🎉"/>
+  <meta property="og:description" content="A small page filled with love 💖 Tap and feel the magic."/>
+  <meta property="og:type" content="website"/>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="stage1">
+
+<canvas id="bgCanvas"></canvas>
+
+<main class="container">
+
+<!-- STAGE 1 : Candle Lighting -->
+<section id="stage1" class="stage card">
+  <h1>🎂 Light the Birthday Candles</h1>
+  <div class="cake">
+    <div class="cake-body"></div>
+    <div class="candles">
+      <div class="candle"><span class="flame"></span></div>
+      <div class="candle"><span class="flame"></span></div>
+      <div class="candle"><span class="flame"></span></div>
+    </div>
+  </div>
+  <button id="lightBtn" class="btn">Light Candles ✨</button>
+  <button id="next1" class="btn ghost hidden">Continue ➜</button>
+</section>
+
+<!-- STAGE 2 -->
+<section id="stage2" class="stage card hidden">
+  <h1>🎉 Happy Birthday, Dad</h1>
+  <p id="t2"></p>
+  <button id="next2" class="btn">Tap to continue ➜</button>
+</section>
+
+<!-- STAGE 3 -->
+<section id="stage3" class="stage card hidden">
+  <div class="circle">💞</div>
+  <p id="t3"></p>
+  <button id="next3" class="btn">Tap to continue ➜</button>
+</section>
+
+<!-- STAGE 4 -->
+<section id="stage4" class="stage card hidden">
+  <h2>A few things we want you to know</h2>
+  <div id="points"></div>
+  <button id="reveal" class="btn">Tap to reveal ➜</button>
+</section>
+
+<!-- STAGE 5 -->
+<section id="stage5" class="stage card hidden final">
+  <h1>Thank you, Dad 💙</h1>
+  <p id="t5"></p>
+
+  <div class="actions">
+    <button id="save" class="btn ghost">Save Note</button>
+    <a id="whatsapp" class="btn glow" target="_blank">Share on WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:system-ui,Segoe UI,Roboto;
+  min-height:100vh;
+  display:flex;justify-content:center;align-items:center;
+  transition:background 1s;
+}
+canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+.container{max-width:900px;width:100%;padding:16px;z-index:1}
+
+.stage{
+  background:rgba(255,255,255,.9);
+  border-radius:20px;
+  padding:24px;
+  text-align:center;
+  box-shadow:0 30px 80px rgba(0,0,0,.25);
+}
+.hidden{display:none}
+
+h1,h2{margin-bottom:10px}
+p{line-height:1.8;font-size:1.05rem}
+
+.btn{
+  margin-top:14px;
+  padding:12px 18px;
+  border-radius:999px;
+  border:none;
+  font-weight:700;
+  cursor:pointer;
+  background:linear-gradient(90deg,#ffd966,#ff6b6b);
+}
+.btn.ghost{background:#eee}
+.btn.glow{
+  color:#2b1a00;
+  box-shadow:0 0 25px #ffd966,0 0 45px #ff6b6b;
+}
+
+/* backgrounds */
+body.stage1{background:linear-gradient(#fff6e6,#ffd6b2)}
+body.stage2{background:linear-gradient(#fff0f6,#ffe1eb)}
+body.stage3{background:linear-gradient(#f0f8ff,#d8ecff)}
+body.stage4{background:linear-gradient(#f7fff0,#e6ffe6)}
+body.stage5{background:linear-gradient(135deg,#0f1724,#1b2340);color:white}
+
+/* cake */
+.cake{position:relative;margin:20px auto;width:220px;height:140px}
+.cake-body{
+  position:absolute;bottom:0;width:100%;height:90px;
+  background:linear-gradient(#ffb36b,#ff884d);
+  border-radius:14px;
+}
+.candles{position:absolute;top:-40px;width:100%;display:flex;justify-content:space-around}
+.candle{
+  width:14px;height:40px;background:#fff;border-radius:6px;
+}
+.flame{
+  width:18px;height:22px;margin:-18px auto 0;
+  border-radius:50%;
+  background:radial-gradient(circle,#fff7b0,#ff8a00);
+  opacity:0;transform:scale(0);
+}
+.flame.lit{
+  opacity:1;transform:scale(1);
+  animation:flicker .6s infinite alternate;
+}
+@keyframes flicker{
+  0%{transform:scale(1)}
+  100%{transform:scale(1.1)}
+}
+
+/* stage 3 */
+.circle{
+  width:120px;height:120px;
+  margin:0 auto 12px;
+  border-radius:50%;
+  background:linear-gradient(#fff,#ffe6f0);
+  font-size:48px;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* stage 5 */
+.final h1{
+  font-size:2.4rem;
+  animation:pulse 3s infinite;
+}
+@keyframes pulse{
+  50%{transform:scale(1.05)}
+}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
